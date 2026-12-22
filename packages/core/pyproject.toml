@@ -24,7 +24,7 @@ dependencies = [
     "torchaudio==2.11.0",
     "demucs==4.1.0",
     "muq==0.1.0",
-    "transformers==5.10.1",
+    "transformers==5.25.0",
 ]
 
 [tool.setuptools.packages.find]
