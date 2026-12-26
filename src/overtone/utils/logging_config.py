@@ -8,6 +8,15 @@ from logging import FileHandler, Formatter, StreamHandler
 from .. import config
 
 
+def ensure_std_streams():
+    """Points missing stdout/stderr at devnull. Without a console
+    (overtone-gui) both are None, and libraries that use them crash:
+    transformers calls sys.stdout.isatty() while loading MuQ."""
+    for name in ("stdout", "stderr"):
+        if getattr(sys, name) is None:
+            setattr(sys, name, open(os.devnull, "w", encoding="utf-8"))  # noqa: SIM115 - open for the process's life
+
+
 def configure_logging():
     root = logging.getLogger()
     if root.handlers:

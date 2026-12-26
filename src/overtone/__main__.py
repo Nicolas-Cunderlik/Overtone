@@ -18,6 +18,7 @@ import truststore
 from PyQt5.QtWidgets import QApplication
 
 from overtone.ui.main_window import SpotifyApp
+from overtone.utils.logging_config import ensure_std_streams
 
 # logging is configured by overtone.utils.logging_config on import
 logger = logging.getLogger(__name__)
@@ -55,6 +56,7 @@ def self_test():
 
 
 def main(argv=None):
+    ensure_std_streams()
     truststore.inject_into_ssl()
     argv = sys.argv if argv is None else argv
     if "--self-test" in argv:
