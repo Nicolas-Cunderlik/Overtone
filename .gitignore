@@ -19,9 +19,6 @@ dist/
 data/
 models/
 
-# Optional title font (licensed separately)
-*.ttf
-
 # Logs and caches - the app writes these to %LOCALAPPDATA%\Overtone, but
 # older versions wrote them into the repo
 *.log

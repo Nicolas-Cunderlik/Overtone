@@ -48,7 +48,7 @@ def main():
     iscc = find_iscc()
     version = tomllib.loads((REPO / "pyproject.toml").read_text(encoding="utf-8"))["project"]["version"]
     # Every package's whole build/: setuptools reuses build/lib, so a file dropped
-    # from a package (e.g. the excluded font) would otherwise stay in its next wheel
+    # from a package would otherwise stay in its next wheel
     for folder in SETUPTOOLS_BUILD_DIRS:
         shutil.rmtree(folder, ignore_errors=True)
     (BUILD / "wheels").mkdir(parents=True)

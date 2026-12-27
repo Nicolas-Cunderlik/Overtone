@@ -17,7 +17,7 @@ PACKAGE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 ASSET_DIR = os.path.join(PACKAGE_DIR, "assets")
 APP_ICON_PATH = os.path.join(ASSET_DIR, "SpotifyAppLogo.png")
-TITLE_FONT_PATH = os.path.join(ASSET_DIR, "KdamThmorPro-Regular.ttf")  # optional, not in git
+TITLE_FONT_PATH = os.path.join(ASSET_DIR, "KdamThmorPro-Regular.ttf")  # license: KdamThmorPro-OFL.txt beside it
 
 APP_DATA_DIR = os.environ.get("OVERTONE_DATA_DIR", user_data_dir(APP_NAME, appauthor=False))
 SPOTIFY_TOKEN_CACHE_PATH = os.path.join(APP_DATA_DIR, "spotify_token.json")
