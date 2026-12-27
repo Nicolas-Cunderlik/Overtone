@@ -1,9 +1,15 @@
 # Third-party notices
 
 Overtone itself is proprietary (see LICENSE). The components below keep their
-own licenses. The installer does not bundle them: it downloads each one from
-its publisher (PyPI, the PyTorch package index, Hugging Face, GitHub) during
-setup.
+own licenses. Only the font and uv are bundled with the installer: it downloads
+everything else from its publisher (PyPI, the PyTorch package index, Hugging
+Face, GitHub) during setup.
+
+## Font
+
+- **Kdam Thmor Pro**, Copyright 2022 The Kdam Thmor Pro Project Authors
+  (https://www.github.com/sovichet/kdam-thmor-pro). SIL Open Font License 1.1;
+  the full text ships beside the font, in `overtone/assets/KdamThmorPro-OFL.txt`.
 
 ## Models
 
