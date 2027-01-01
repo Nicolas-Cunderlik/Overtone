@@ -13,7 +13,7 @@ requires-python = ">=3.13"
 # without rebuilding the catalog stem index: live songs are only comparable
 # with catalog songs embedded by the same versions.
 dependencies = [
-    "numpy==2.5.4",
+    "numpy==2.6.0",
     "pandas==3.1.0",
     "scikit-learn==1.9.1",
     "joblib==1.6.0",
